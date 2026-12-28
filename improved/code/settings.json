@@ -1,0 +1,19 @@
+{
+  "experiment_kept": {"value": "inside", "place": "WP pages 6-7: 385 consultants in the inside-the-frontier experiment; Tables 1-3 use them only"},
+  "arms": {"value": {"control": "control", "gpt_only": "GPT Only", "gpt_overview": "GPT + Overview"}, "place": "WP page 7: three conditions"},
+  "composite": {"value": "answered_only", "options": ["answered_only", "blanks_as_zero"], "place": "WP page 9 ('each question that participants didn't leave unanswered', 'averaged these scores across all questions'); published Figure 3 notes ('across all applicable tasks')"},
+  "n_graders": {"value": 2, "options": [2, 3], "place": "WP page 9 (two graders); published version page 7 (three graders)"},
+  "missing_grader": {"value": "use_present", "options": ["use_present", "drop_question"], "place": "not stated"},
+  "n_questions_experimental": {"value": 18, "place": "WP page 9; Table 2 notes; published Table 5 notes ('of 18')"},
+  "timing_last_question": {"value": 18, "place": "WP page 12: time to reach the last question, 'having completed the first 17 questions'"},
+  "timing_unreached": {"value": "cap", "options": ["cap", "drop"], "place": "not stated; Table 3 has 385 observations in every column"},
+  "time_limit_experimental_s": {"value": 5400, "place": "WP page 7: 90 minutes for the experimental task"},
+  "time_limit_assessment_s": {"value": 1800, "place": "WP page 7: 30 minutes for the assessment task"},
+  "se_type": {"value": "HC1", "options": ["HC0", "HC1", "HC2", "HC3"], "place": "Table notes: 'robust standard errors', variant not named"},
+  "low_tenure_max_years": {"value": 1.0, "place": "WP footnote 9: 'with BCG for a year or less'"},
+  "location_regions": {"value": ["Europe", "Middle East"], "place": "WP footnote 9"},
+  "english_native_value": {"value": "Native", "place": "WP footnote 9"},
+  "female_value": {"value": "Female", "place": "WP footnote 9"},
+  "tech_open_cut": {"value": 4, "place": "WP footnote 9 says 'higher receptivity'; cut on the 1-5 item not stated"},
+  "ai_exposure_controls": {"value": ["auto_share_now", "job_automatable", "fam_text_tools", "fam_image_tools", "fam_prompt_eng", "fam_llm_mechanics", "chatgpt_use"], "place": "WP Table 1 notes (three groups, unnamed); published Table 4 notes (seven, named)"}
+}

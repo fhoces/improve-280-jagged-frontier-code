@@ -1,0 +1,4 @@
+file	public_address	date	sha256	note
+working paper (HBS 24-013, Sept 2023)	https://www.hbs.edu/ris/Publication%20Files/24-013_d9b45b68-9e74-42d6-a1c6-c72fb70c7282.pdf	2026-11-25 (census copy)	81614bb0eedad198ebce811c521a6ef303db56a2698660d68b2e70d0293eeb42	source of the targets in test/targets.tsv; not redistributed
+published version (Organization Science 37(2), 2026)	https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf	2026-12-28	433c4d57cb9a4e60869594b1b8e701d71b57d092abb053ce88be42ae1aed00ce	source of test/summary_printed.tsv and the OS2026 targets; not redistributed
+enrollment survey, grades, question log	not public (collected by the firm, held by the authors)	-	-	the chain needs them; none obtained

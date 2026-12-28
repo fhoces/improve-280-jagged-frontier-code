@@ -1,0 +1,18 @@
+switch	value	options	place_in_paper
+experiment_kept	"inside"	""	WP pages 6-7: 385 consultants in the inside-the-frontier experiment; Tables 1-3 use them only
+arms	{"control": "control", "gpt_only": "GPT Only", "gpt_overview": "GPT + Overview"}	""	WP page 7: three conditions
+composite	"answered_only"	["answered_only", "blanks_as_zero"]	WP page 9 ('each question that participants didn't leave unanswered', 'averaged these scores across all questions'); published Figure 3 notes ('across all applicable tasks')
+n_graders	2	[2, 3]	WP page 9 (two graders); published version page 7 (three graders)
+missing_grader	"use_present"	["use_present", "drop_question"]	not stated
+n_questions_experimental	18	""	WP page 9; Table 2 notes; published Table 5 notes ('of 18')
+timing_last_question	18	""	WP page 12: time to reach the last question, 'having completed the first 17 questions'
+timing_unreached	"cap"	["cap", "drop"]	not stated; Table 3 has 385 observations in every column
+time_limit_experimental_s	5400	""	WP page 7: 90 minutes for the experimental task
+time_limit_assessment_s	1800	""	WP page 7: 30 minutes for the assessment task
+se_type	"HC1"	["HC0", "HC1", "HC2", "HC3"]	Table notes: 'robust standard errors', variant not named
+low_tenure_max_years	1.0	""	WP footnote 9: 'with BCG for a year or less'
+location_regions	["Europe", "Middle East"]	""	WP footnote 9
+english_native_value	"Native"	""	WP footnote 9
+female_value	"Female"	""	WP footnote 9
+tech_open_cut	4	""	WP footnote 9 says 'higher receptivity'; cut on the 1-5 item not stated
+ai_exposure_controls	["auto_share_now", "job_automatable", "fam_text_tools", "fam_image_tools", "fam_prompt_eng", "fam_llm_mechanics", "chatgpt_use"]	""	WP Table 1 notes (three groups, unnamed); published Table 4 notes (seven, named)

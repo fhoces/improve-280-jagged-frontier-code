@@ -1,0 +1,38 @@
+# Regression step checked on values the paper prints (published Table 2 against WP Tables 2-3 and published Table 4, column 1)
+PASS	OS2026 Table4 col 1 gpt_overview coef	printed 1.482	from Table 2 [1.4700, 1.4900]
+INFO	OS2026 Table4 col 1 gpt_overview SE (HC0)	printed 0.061	from Table 2 [0.0600, 0.0612], consistent
+PASS	OS2026 Table4 col 1 gpt_overview SE (HC1)	printed 0.061	from Table 2 [0.0602, 0.0615]
+PASS	OS2026 Table4 col 1 gpt_overview SE (HC2)	printed 0.061	from Table 2 [0.0602, 0.0615]
+INFO	OS2026 Table4 col 1 gpt_overview SE (HC3)	printed 0.061	from Table 2 [0.0605, 0.0617], consistent
+PASS	OS2026 Table4 col 1 gpt_only coef	printed 1.307	from Table 2 [1.2900, 1.3100]
+INFO	OS2026 Table4 col 1 gpt_only SE (HC0)	printed 0.067	from Table 2 [0.0658, 0.0670], consistent
+PASS	OS2026 Table4 col 1 gpt_only SE (HC1)	printed 0.067	from Table 2 [0.0660, 0.0673]
+PASS	OS2026 Table4 col 1 gpt_only SE (HC2)	printed 0.067	from Table 2 [0.0660, 0.0673]
+INFO	OS2026 Table4 col 1 gpt_only SE (HC3)	printed 0.067	from Table 2 [0.0663, 0.0675], consistent
+PASS	OS2026 Table4 col 1 R2	printed 0.61	from Table 2 [0.6021, 0.6177]
+INFO	OS2026 Table4 col 1 p(GPT = GPT + Overview)	printed 0.014	from rounded Table 2 means 0.012 (diagnostic, not a check)
+PASS	WP2023 Table2 col 1 gpt_overview coef	printed 0.111	from Table 2 [0.1000, 0.1200]
+INFO	WP2023 Table2 col 1 gpt_overview SE (HC0)	printed 0.02	from Table 2 [0.0193, 0.0206], consistent
+PASS	WP2023 Table2 col 1 gpt_overview SE (HC1)	printed 0.02	from Table 2 [0.0194, 0.0206]
+PASS	WP2023 Table2 col 1 gpt_overview SE (HC2)	printed 0.02	from Table 2 [0.0194, 0.0206]
+INFO	WP2023 Table2 col 1 gpt_overview SE (HC3)	printed 0.02	from Table 2 [0.0195, 0.0207], consistent
+PASS	WP2023 Table2 col 1 gpt_only coef	printed 0.09	from Table 2 [0.0800, 0.1000]
+INFO	WP2023 Table2 col 1 gpt_only SE (HC0)	printed 0.021	from Table 2 [0.0198, 0.0211], consistent
+PASS	WP2023 Table2 col 1 gpt_only SE (HC1)	printed 0.021	from Table 2 [0.0199, 0.0211]
+PASS	WP2023 Table2 col 1 gpt_only SE (HC2)	printed 0.021	from Table 2 [0.0199, 0.0211]
+INFO	WP2023 Table2 col 1 gpt_only SE (HC3)	printed 0.021	from Table 2 [0.0200, 0.0212], consistent
+PASS	WP2023 Table2 col 1 R2	printed 0.083	from Table 2 [0.0646, 0.1036]
+INFO	WP2023 Table2 col 1 p(GPT = GPT + Overview)	printed 0.282	from rounded Table 2 means 0.304 (diagnostic, not a check)
+PASS	WP2023 Table3 col 1 gpt_overview coef	printed -1129.143	from Table 2 [-1130.0000, -1128.0000]
+INFO	WP2023 Table3 col 1 gpt_overview SE (HC0)	printed 135.181	from Table 2 [134.6264, 134.7482], ruled out
+PASS	WP2023 Table3 col 1 gpt_overview SE (HC1)	printed 135.181	from Table 2 [135.1540, 135.2762]
+PASS	WP2023 Table3 col 1 gpt_overview SE (HC2)	printed 135.181	from Table 2 [135.1590, 135.2813]
+INFO	WP2023 Table3 col 1 gpt_overview SE (HC3)	printed 135.181	from Table 2 [135.6938, 135.8165], ruled out
+PASS	WP2023 Table3 col 1 gpt_only coef	printed -1388.415	from Table 2 [-1389.0000, -1387.0000]
+INFO	WP2023 Table3 col 1 gpt_only SE (HC0)	printed 150.204	from Table 2 [149.5700, 149.6890], ruled out
+PASS	WP2023 Table3 col 1 gpt_only SE (HC1)	printed 150.204	from Table 2 [150.1562, 150.2757]
+PASS	WP2023 Table3 col 1 gpt_only SE (HC2)	printed 150.204	from Table 2 [150.1521, 150.2716]
+INFO	WP2023 Table3 col 1 gpt_only SE (HC3)	printed 150.204	from Table 2 [150.7365, 150.8564], ruled out
+PASS	WP2023 Table3 col 1 R2	printed 0.196	from Table 2 [0.1954, 0.1962]
+INFO	WP2023 Table3 col 1 p(GPT = GPT + Overview)	printed 0.137	from rounded Table 2 means 0.138 (diagnostic, not a check)
+# ALL PASSED

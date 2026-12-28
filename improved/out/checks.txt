@@ -1,0 +1,74 @@
+# Checks of study 280 on made-up files (never the authors' data). result, check, ours, other
+PASS	independent Table1 col 1 gpt_overview coef	1.648293	1.648293
+PASS	independent Table1 col 1 gpt_overview se	0.071762	0.071762
+PASS	independent Table1 col 1 N	385	385
+PASS	independent Table1 col 1 gpt_only coef	1.490647	1.490647
+PASS	independent Table1 col 1 gpt_only se	0.069804	0.069804
+PASS	independent Table1 col 1 N	385	385
+PASS	independent Table1 col 2 gpt_overview coef	1.613103	1.613103
+PASS	independent Table1 col 2 gpt_overview se	0.056242	0.056242
+PASS	independent Table1 col 2 N	385	385
+PASS	independent Table1 col 2 gpt_only coef	1.481981	1.481981
+PASS	independent Table1 col 2 gpt_only se	0.058968	0.058968
+PASS	independent Table1 col 2 N	385	385
+PASS	independent Table1 col 3 gpt_overview coef	1.609283	1.609283
+PASS	independent Table1 col 3 gpt_overview se	0.057698	0.057698
+PASS	independent Table1 col 3 N	385	385
+PASS	independent Table1 col 3 gpt_only coef	1.480140	1.480140
+PASS	independent Table1 col 3 gpt_only se	0.059647	0.059647
+PASS	independent Table1 col 3 N	385	385
+PASS	independent Table2 col 1 gpt_overview coef	0.071761	0.071761
+PASS	independent Table2 col 1 gpt_overview se	0.008816	0.008816
+PASS	independent Table2 col 1 N	385	385
+PASS	independent Table2 col 1 gpt_only coef	0.073832	0.073832
+PASS	independent Table2 col 1 gpt_only se	0.008722	0.008722
+PASS	independent Table2 col 1 N	385	385
+PASS	independent Table2 col 2 gpt_overview coef	0.071689	0.071689
+PASS	independent Table2 col 2 gpt_overview se	0.008872	0.008872
+PASS	independent Table2 col 2 N	385	385
+PASS	independent Table2 col 2 gpt_only coef	0.074132	0.074132
+PASS	independent Table2 col 2 gpt_only se	0.008802	0.008802
+PASS	independent Table2 col 2 N	385	385
+PASS	independent Table2 col 3 gpt_overview coef	0.071050	0.071050
+PASS	independent Table2 col 3 gpt_overview se	0.008855	0.008855
+PASS	independent Table2 col 3 N	385	385
+PASS	independent Table2 col 3 gpt_only coef	0.074514	0.074514
+PASS	independent Table2 col 3 gpt_only se	0.008914	0.008914
+PASS	independent Table2 col 3 N	385	385
+PASS	independent Table3 col 1 gpt_overview coef	-1058.673761	-1058.673761
+PASS	independent Table3 col 1 gpt_overview se	30.170964	30.170964
+PASS	independent Table3 col 1 N	385	385
+PASS	independent Table3 col 1 gpt_only coef	-1294.489911	-1294.489911
+PASS	independent Table3 col 1 gpt_only se	29.189053	29.189053
+PASS	independent Table3 col 1 N	385	385
+PASS	independent Table3 col 2 gpt_overview coef	-1058.235636	-1058.235636
+PASS	independent Table3 col 2 gpt_overview se	30.585414	30.585414
+PASS	independent Table3 col 2 N	385	385
+PASS	independent Table3 col 2 gpt_only coef	-1292.439737	-1292.439737
+PASS	independent Table3 col 2 gpt_only se	29.051568	29.051568
+PASS	independent Table3 col 2 N	385	385
+PASS	independent Table3 col 3 gpt_overview coef	-1054.549672	-1054.549672
+PASS	independent Table3 col 3 gpt_overview se	31.340419	31.340419
+PASS	independent Table3 col 3 N	385	385
+PASS	independent Table3 col 3 gpt_only coef	-1288.311721	-1288.311721
+PASS	independent Table3 col 3 gpt_only se	29.735456	29.735456
+PASS	independent Table3 col 3 N	385	385
+PASS	Table1 col 1 gpt_overview = difference of arm means	1.648293	1.648293
+PASS	Table1 col 1 gpt_only = difference of arm means	1.490647	1.490647
+PASS	Table1 control mean	4.146921	4.146921
+PASS	Table2 col 1 gpt_overview = difference of arm means	0.071761	0.071761
+PASS	Table2 col 1 gpt_only = difference of arm means	0.073832	0.073832
+PASS	Table2 control mean	0.857692	0.857692
+PASS	Table3 col 1 gpt_overview = difference of arm means	-1058.673761	-1058.673761
+PASS	Table3 col 1 gpt_only = difference of arm means	-1294.489911	-1294.489911
+PASS	Table3 control mean	4770.301538	4770.301538
+PASS	arm sizes inside the frontier	{'control': 130, 'gpt_only': 129, 'gpt_overview': 126}	{control: 130, gpt_only: 129, gpt_overview: 126}
+PASS	missing grades file stops	exit 2	STOP in message
+PASS	planted error must fail: P1 outside-the-frontier subjects kept	caught	caught
+PASS	planted error must fail: P2 first grader only	caught	caught
+PASS	planted error must fail: P3 blanks counted as zero	caught	caught
+PASS	planted error must fail: P4 treatment labels swapped	caught	caught
+PASS	planted error must fail: P5 subjects who never reached question 18 dropped from timing	caught	caught
+PASS	planted error must fail: P6 mean over grade rows, not over question means	caught	caught
+PASS	comparison with the paper fails on made-up files	exit 1	exit 1
+# ALL PASSED: 72 checks

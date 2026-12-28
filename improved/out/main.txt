@@ -1,0 +1,5 @@
+Main output: WP Table 1, column 1 (quality inside the frontier on the two treatment dummies, HC1)
+inputs folder: made_up (numbers from made-up files are never numbers of the study)
+N = 385, R2 = 0.635, control mean = 4.147, p(GPT = GPT + Overview) = 0.027
+GPT + Overview  1.648 (0.072), 39.7% of the control mean
+GPT Only        1.491 (0.070), 35.9% of the control mean

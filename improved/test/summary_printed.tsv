@@ -1,0 +1,10 @@
+outcome	arm	n	mean	sd	decimals_mean	decimals_sd	place
+quality_OS2026	gpt_overview	126	5.86	0.52	2	2	published version Table 2
+quality_OS2026	gpt_only	129	5.68	0.61	2	2	published version Table 2
+quality_OS2026	control	130	4.38	0.45	2	2	published version Table 2
+completion	gpt_overview	126	0.93	0.15	2	2	published version Table 2
+completion	gpt_only	129	0.91	0.16	2	2	published version Table 2
+completion	control	130	0.82	0.17	2	2	published version Table 2
+timing	gpt_overview	126	3894	1281	0	0	published version Table 2
+timing	gpt_only	129	3635	1494	0	0	published version Table 2
+timing	control	130	5023	827	0	0	published version Table 2
