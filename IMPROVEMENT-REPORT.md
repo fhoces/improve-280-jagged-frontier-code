@@ -61,3 +61,7 @@ With the authors' records: put the three files and a `columns.tsv` that maps the
 
 ## 9. Files
 `improved/code/`: the chain (`chain.py`), the one command (`run_all.py`) and every open choice (`settings.json`). `improved/test/`: the generator of the made-up files and their column map, the tests, the printed targets and the printed means and SDs used by the check on printed values. `improved/out/`: the outputs on made-up files, the choices with their place in the paper, and the checks. `improved/inputs/SOURCES.tsv`: the sources and the records the chain needs.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
